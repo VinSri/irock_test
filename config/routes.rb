@@ -9,6 +9,7 @@ Rails.application.routes.draw do
   # get "manifest" => "rails/pwa#manifest", as: :pwa_manifest
   # get "service-worker" => "rails/pwa#service_worker", as: :pwa_service_worker
 
-  # Defines the root path route ("/")
-  # root "posts#index"
+  root "waiting_lists#new"
+  post "waiting_lists", to: "waiting_lists#create", as: :waiting_lists
+  get  "thank_you",     to: "waiting_lists#thank_you", as: :thank_you
 end
