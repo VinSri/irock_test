@@ -9,10 +9,10 @@ export default class extends Controller {
         const submitBtn = this.submitTarget
 
         if (email === "" ) {
-            errorEl.textContent = "Please provide a valid email address"
+            errorEl.textContent = "Please provide an email before submitting the form"
             submitBtn.disabled = true
         } else if (!email.includes("@")) {
-            errorEl.textContent = "The email must have an @ character"
+            errorEl.textContent = "Please the email must have an @ character"
             submitBtn.disabled = true
         } else {
             errorEl.textContent = ""
